@@ -1,0 +1,33 @@
+{
+  "name": "kuhlman-white-oak",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Kuhlman Mortuary (static lead-gen) + White Oak Pet Memorials (commerce + client portal) — one Next.js app, two domains, one Supabase, one Vercel project.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:types": "supabase gen types typescript --linked > types/database.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.0",
+    "@supabase/supabase-js": "^2.48.1",
+    "clsx": "^2.1.1",
+    "motion": "^12.40.0",
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "stripe": "^22.2.1",
+    "tailwind-merge": "^2.6.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.1",
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.7",
+    "@types/react-dom": "^19.0.3",
+    "tailwindcss": "^4.3.1",
+    "typescript": "^5.7.3"
+  }
+}

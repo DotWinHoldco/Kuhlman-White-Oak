@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500;600&family=Hanken+Grotesk:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #2E2E2E; }
+  ::selection { background: #DCC39A; color: #2E2E2E; }
+  img { display: block; }
+  .wo-doc { font-family: 'Hanken Grotesk', sans-serif; color: #2E2E2E; -webkit-font-smoothing: antialiased; }
+</style>
+</helmet>
+
+<div class="wo-doc" style="max-width:1080px; margin:0 auto; background:#F4EFE6; overflow:hidden; box-shadow:0 0 120px rgba(0,0,0,0.4);">
+
+  <!-- ================= COVER ================= -->
+  <section data-screen-label="Cover" style="position:relative; background:#393939; padding:30px; min-height:880px; display:flex;">
+    <div style="position:absolute; inset:0; background:radial-gradient(circle at 50% 40%, rgba(176,137,79,0.20) 0%, rgba(176,137,79,0.05) 36%, rgba(176,137,79,0) 60%); pointer-events:none;"></div>
+    <div style="position:relative; flex:1; border:1px solid rgba(176,137,79,0.45); display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:64px 40px;">
+      <div style="font-family:'Cinzel',serif; font-size:13px; letter-spacing:.42em; color:#C8A977; text-align:center;">Brand &amp; Identity Guidelines</div>
+      <div style="display:flex; flex-direction:column; align-items:center;">
+        <img src="brand/full-cream.svg" style="width:min(360px,64vw); height:auto;" alt="White Oak Pet Memorial">
+        <div style="display:flex; align-items:center; gap:18px; margin-top:30px;">
+          <span style="width:64px; height:1px; background:rgba(176,137,79,0.55);"></span>
+          <img src="brand/leaf-gold.svg" style="width:34px;">
+          <span style="width:64px; height:1px; background:rgba(176,137,79,0.55);"></span>
+        </div>
+        <div style="font-family:'Pinyon Script',cursive; font-size:42px; color:#E7D8BC; margin-top:18px; line-height:1; white-space:nowrap;">Where memory takes root</div>
+      </div>
+      <div style="display:flex; align-items:center; justify-content:space-between; width:100%; font-family:'Cinzel',serif; font-size:11px; letter-spacing:.3em; color:#8E8C87;">
+        <span>Volume One</span>
+        <span>MMXXVI</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTENTS ================= -->
+  <section data-screen-label="Contents" style="background:#FBF8F1; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:46px;">
+      <span style="font-family:'Cinzel',serif; font-size:13px; letter-spacing:.3em; color:#B0894F;">Contents</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">White Oak Pet Memorial</span>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px 64px;">
+      <a href="#brand" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">01</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">The Brand</span><span style="font-size:12px; color:#9A9892;">Promise &amp; voice</span></a>
+      <a href="#logo" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">02</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">The Logo</span><span style="font-size:12px; color:#9A9892;">Anatomy &amp; space</span></a>
+      <a href="#variants" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">03</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">Variants &amp; Misuse</span><span style="font-size:12px; color:#9A9892;">Do &amp; don't</span></a>
+      <a href="#mark" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">04</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">The Oak Mark</span><span style="font-size:12px; color:#9A9892;">Icon &amp; avatar</span></a>
+      <a href="#color" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">05</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">Color</span><span style="font-size:12px; color:#9A9892;">Palette &amp; ratio</span></a>
+      <a href="#type" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">06</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">Typography</span><span style="font-size:12px; color:#9A9892;">Four voices</span></a>
+      <a href="#leaf" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">07</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">The Leaf</span><span style="font-size:12px; color:#9A9892;">Our signature</span></a>
+      <a href="#use" style="display:flex; align-items:baseline; gap:18px; padding:18px 0; border-bottom:1px solid #ECE4D3; text-decoration:none; color:#2E2E2E;"><span style="font-family:'Cinzel',serif; font-size:13px; color:#B0894F; width:28px;">08</span><span style="font-family:'Cormorant Garamond',serif; font-size:26px; flex:1;">In Use</span><span style="font-size:12px; color:#9A9892;">Applications</span></a>
+    </div>
+  </section>
+
+  <!-- ================= 01 THE BRAND (philosophy) ================= -->
+  <section id="brand" data-screen-label="The Brand" style="position:relative; background:#484848; padding:104px 64px; text-align:center; overflow:hidden;">
+    <div style="position:absolute; inset:0; background:radial-gradient(circle at 50% 38%, rgba(176,137,79,0.16), rgba(176,137,79,0) 58%); pointer-events:none;"></div>
+    <div style="position:relative;">
+      <div style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.34em; color:#C8A977; margin-bottom:30px;">Our Promise</div>
+      <h1 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:clamp(40px,7vw,76px); line-height:1.08; margin:0; color:#F4EFE6; letter-spacing:-.01em;">A gentle place<br>for goodbye.</h1>
+      <div style="display:flex; align-items:center; justify-content:center; gap:18px; margin:34px 0;">
+        <span style="width:70px; height:1px; background:rgba(176,137,79,0.5);"></span>
+        <img src="brand/leaf-gold.svg" style="width:32px;">
+        <span style="width:70px; height:1px; background:rgba(176,137,79,0.5);"></span>
+      </div>
+      <p style="max-width:600px; margin:0 auto; font-size:18px; line-height:1.8; color:#C7C5C0;">White Oak was built for the quiet after. We care for pets with the same tenderness their families did, and we hold their memory the way an oak holds the ground. Steady, sheltering, and slow to let go.</p>
+      <div style="font-family:'Pinyon Script',cursive; font-size:36px; color:#E7D8BC; margin-top:34px; white-space:nowrap;">Where memory takes root</div>
+    </div>
+  </section>
+
+  <!-- ================= 02 THE LOGO ================= -->
+  <section id="logo" data-screen-label="The Logo" style="background:#FBF8F1; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">02</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">The Logo</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">The primary lockup</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">The oak, the family resting beneath it, and the name belong together. This is the face of White Oak and the first choice in almost every setting.</p>
+
+    <div style="position:relative; background:#FFFFFF; border:1px solid #ECE4D3; border-radius:18px; padding:64px; display:flex; justify-content:center; overflow:hidden;">
+      <div style="position:absolute; left:50%; top:46%; width:560px; height:560px; transform:translate(-50%,-50%); background:radial-gradient(circle, rgba(176,137,79,0.12), rgba(176,137,79,0) 62%);"></div>
+      <img src="brand/full-silver.svg" style="position:relative; width:min(300px,70vw);" alt="Primary lockup">
+    </div>
+
+    <!-- anatomy -->
+    <div style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.24em; color:#B0894F; margin:56px 0 22px;">Anatomy</div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:24px;">
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px; text-align:center;">
+        <div style="height:130px; display:flex; align-items:center; justify-content:center;"><img src="brand/oak-silver.svg" style="width:118px;"></div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:23px; color:#2E2E2E; margin-top:14px;">The Oak &amp; Companions</div>
+        <p style="margin:8px 0 0; font-size:13px; line-height:1.6; color:#8A8884;">A sheltering oak with a dog and cat at rest. The heart of the mark.</p>
+      </div>
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px; text-align:center;">
+        <div style="height:130px; display:flex; align-items:center; justify-content:center;"><img src="brand/word-silver.svg" style="width:200px;"></div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:23px; color:#2E2E2E; margin-top:14px;">The Wordmark</div>
+        <p style="margin:8px 0 0; font-size:13px; line-height:1.6; color:#8A8884;">Engraved Roman capitals, set wide and calm. Always paired with the leaf rule.</p>
+      </div>
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px; text-align:center;">
+        <div style="height:130px; display:flex; align-items:center; justify-content:center;"><img src="brand/leaf-silver.svg" style="width:76px;"></div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:23px; color:#2E2E2E; margin-top:14px;">The Leaf</div>
+        <p style="margin:8px 0 0; font-size:13px; line-height:1.6; color:#8A8884;">A single white-oak leaf. Our quiet signature and recurring motif.</p>
+      </div>
+    </div>
+
+    <!-- clear space + min size -->
+    <div style="display:grid; grid-template-columns:1.25fr 1fr; gap:24px; margin-top:24px;">
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:32px;">
+        <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#B0894F; margin-bottom:20px;">Clear Space</div>
+        <div style="display:flex; align-items:center; gap:26px; flex-wrap:wrap;">
+          <div style="padding:26px; border:1px dashed #D6CFBE; border-radius:10px;"><img src="brand/full-silver.svg" style="width:118px;"></div>
+          <p style="margin:0; flex:1; min-width:170px; font-size:14px; line-height:1.65; color:#5A5854;">Hold clear space on every side equal to the height of the wordmark. Let the mark breathe. Nothing else enters this margin.</p>
+        </div>
+      </div>
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:32px;">
+        <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#B0894F; margin-bottom:20px;">Minimum Size</div>
+        <div style="display:flex; align-items:flex-end; gap:28px;">
+          <div style="text-align:center;"><img src="brand/full-silver.svg" style="width:92px;"><div style="font-size:11px; color:#9A9892; margin-top:10px;">Full &middot; 92px</div></div>
+          <div style="text-align:center;"><img src="brand/oak-silver.svg" style="width:40px;"><div style="font-size:11px; color:#9A9892; margin-top:10px;">Mark &middot; 28px</div></div>
+        </div>
+        <p style="margin:18px 0 0; font-size:14px; line-height:1.65; color:#5A5854;">Below 92px the full lockup loses detail. Use the oak mark alone for small and digital sizes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 VARIANTS & MISUSE ================= -->
+  <section id="variants" data-screen-label="Variants" style="background:#F4EFE6; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">03</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">Variants &amp; Misuse</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">One mark, four dresses</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">Charcoal on light is primary. Each version is the whole mark, simply recolored, never redrawn or rearranged.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:24px;">
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FFFFFF; min-height:260px; display:flex; flex-direction:column;">
+        <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:40px;"><img src="brand/full-silver.svg" style="width:172px;"></div>
+        <div style="padding:14px; border-top:1px solid #ECE4D3; text-align:center; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#9A9892;">Primary &middot; charcoal on light</div>
+      </div>
+      <div style="border:1px solid #393939; border-radius:14px; background:#484848; min-height:260px; display:flex; flex-direction:column;">
+        <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:40px;"><img src="brand/full-cream.svg" style="width:172px;"></div>
+        <div style="padding:14px; border-top:1px solid #5A5A5A; text-align:center; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#A6A49E;">Reversed &middot; cream on charcoal</div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FBF8F1; min-height:260px; display:flex; flex-direction:column;">
+        <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:40px;"><img src="brand/oak-silver.svg" style="width:150px;"></div>
+        <div style="padding:14px; border-top:1px solid #ECE4D3; text-align:center; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#9A9892;">The oak mark</div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FBF8F1; min-height:260px; display:flex; flex-direction:column;">
+        <div style="flex:1; display:flex; align-items:center; justify-content:center; padding:40px;"><img src="brand/word-silver.svg" style="width:240px;"></div>
+        <div style="padding:14px; border-top:1px solid #ECE4D3; text-align:center; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#9A9892;">The wordmark</div>
+      </div>
+    </div>
+
+    <!-- misuse -->
+    <div style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.24em; color:#B0894F; margin:56px 0 22px;">What Not To Do</div>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:20px;">
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FFFFFF; overflow:hidden;">
+        <div style="position:relative; height:140px; display:flex; align-items:center; justify-content:center;"><img src="brand/oak-silver.svg" style="width:150px; height:88px;"><span style="position:absolute; top:10px; right:10px; width:22px; height:22px; border-radius:50%; background:#B25B4A; color:#fff; font-size:13px; display:flex; align-items:center; justify-content:center;">&times;</span></div>
+        <div style="padding:12px; border-top:1px solid #ECE4D3; text-align:center; font-size:12px; color:#6A6864;">Don't stretch</div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FFFFFF; overflow:hidden;">
+        <div style="position:relative; height:140px; display:flex; align-items:center; justify-content:center;"><img src="brand/oak-silver.svg" style="width:104px; transform:rotate(-13deg);"><span style="position:absolute; top:10px; right:10px; width:22px; height:22px; border-radius:50%; background:#B25B4A; color:#fff; font-size:13px; display:flex; align-items:center; justify-content:center;">&times;</span></div>
+        <div style="padding:12px; border-top:1px solid #ECE4D3; text-align:center; font-size:12px; color:#6A6864;">Don't rotate</div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FFFFFF; overflow:hidden;">
+        <div style="position:relative; height:140px; display:flex; align-items:center; justify-content:center;"><img src="brand/oak-silver.svg" style="width:104px; filter:drop-shadow(0 8px 6px rgba(0,0,0,0.5));"><span style="position:absolute; top:10px; right:10px; width:22px; height:22px; border-radius:50%; background:#B25B4A; color:#fff; font-size:13px; display:flex; align-items:center; justify-content:center;">&times;</span></div>
+        <div style="padding:12px; border-top:1px solid #ECE4D3; text-align:center; font-size:12px; color:#6A6864;">Don't add effects</div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; background:#FFFFFF; overflow:hidden;">
+        <div style="position:relative; height:140px; display:flex; align-items:center; justify-content:center;"><img src="brand/oak-wrong.svg" style="width:104px;"><span style="position:absolute; top:10px; right:10px; width:22px; height:22px; border-radius:50%; background:#B25B4A; color:#fff; font-size:13px; display:flex; align-items:center; justify-content:center;">&times;</span></div>
+        <div style="padding:12px; border-top:1px solid #ECE4D3; text-align:center; font-size:12px; color:#6A6864;">Don't recolor</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 THE OAK MARK ================= -->
+  <section id="mark" data-screen-label="The Oak Mark" style="background:#FBF8F1; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">04</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">The Oak Mark</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">The mark, on its own</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">When the full lockup is too small or the space too tight, the oak and its companions carry the brand alone.</p>
+
+    <div style="display:grid; grid-template-columns:1.1fr 1fr; gap:24px; align-items:stretch;">
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:16px; display:flex; align-items:center; justify-content:center; padding:48px;"><img src="brand/oak-silver.svg" style="width:min(240px,60vw);"></div>
+      <div style="display:grid; gap:24px;">
+        <div style="background:#484848; border:1px solid #393939; border-radius:16px; padding:30px; display:flex; align-items:center; gap:26px;">
+          <div style="width:104px; height:104px; border-radius:24px; background:#393939; display:flex; align-items:center; justify-content:center; flex:none;"><img src="brand/oak-cream.svg" style="width:78px;"></div>
+          <div>
+            <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#C8A977;">App Icon</div>
+            <p style="margin:8px 0 0; font-size:13px; line-height:1.6; color:#B7B5AF;">Cream mark on charcoal, rounded. The face of the portal and apps.</p>
+          </div>
+        </div>
+        <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:16px; padding:30px; display:flex; align-items:flex-end; gap:24px;">
+          <div style="text-align:center;"><img src="brand/oak-silver.svg" style="width:54px;"><div style="font-size:11px; color:#9A9892; margin-top:8px;">32px</div></div>
+          <div style="text-align:center;"><img src="brand/oak-silver.svg" style="width:34px;"><div style="font-size:11px; color:#9A9892; margin-top:8px;">20px</div></div>
+          <div style="text-align:center;"><img src="brand/oak-silver.svg" style="width:22px;"><div style="font-size:11px; color:#9A9892; margin-top:8px;">16px</div></div>
+          <p style="margin:0; flex:1; font-size:12px; line-height:1.55; color:#8A8884;">Holds as a favicon and badge down to 16px.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 COLOR ================= -->
+  <section id="color" data-screen-label="Color" style="background:#F4EFE6; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">05</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">Color</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">Charcoal, and a little warmth</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">Charcoal is the color of the mark itself, steady and timeless. Warm neutrals give it room, and a single antique gold keeps it from feeling cold.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-bottom:24px;">
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:150px; background:#484848;"></div><div style="padding:14px 16px; background:#FFF;"><div style="font-weight:600; font-size:14px;">Charcoal</div><div style="font-size:12px; color:#9A9892; margin-top:2px;">#484848 &middot; rgb(72,72,72)</div></div></div>
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:150px; background:#2E2E2E;"></div><div style="padding:14px 16px; background:#FFF;"><div style="font-weight:600; font-size:14px;">Ink</div><div style="font-size:12px; color:#9A9892; margin-top:2px;">#2E2E2E &middot; rgb(46,46,46)</div></div></div>
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:150px; background:#8A8884;"></div><div style="padding:14px 16px; background:#FFF;"><div style="font-weight:600; font-size:14px;">Stone</div><div style="font-size:12px; color:#9A9892; margin-top:2px;">#8A8884 &middot; rgb(138,136,132)</div></div></div>
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:150px; background:#B0894F;"></div><div style="padding:14px 16px; background:#FFF;"><div style="font-weight:600; font-size:14px;">Antique Gold</div><div style="font-size:12px; color:#9A9892; margin-top:2px;">#B0894F &middot; rgb(176,137,79)</div></div></div>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:18px;">
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:96px; background:#D9D4C8;"></div><div style="padding:12px 16px; background:#FFF;"><div style="font-weight:600; font-size:13px;">Mist</div><div style="font-size:12px; color:#9A9892;">#D9D4C8</div></div></div>
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:96px; background:#F4EFE6;"></div><div style="padding:12px 16px; background:#FFF;"><div style="font-weight:600; font-size:13px;">Cream</div><div style="font-size:12px; color:#9A9892;">#F4EFE6</div></div></div>
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:96px; background:#FBF8F1;"></div><div style="padding:12px 16px; background:#FFF;"><div style="font-weight:600; font-size:13px;">Ivory</div><div style="font-size:12px; color:#9A9892;">#FBF8F1</div></div></div>
+      <div style="border-radius:14px; overflow:hidden; border:1px solid #E7DFCF;"><div style="height:96px; background:#E7D8BC;"></div><div style="padding:12px 16px; background:#FFF;"><div style="font-weight:600; font-size:13px;">Warm Light</div><div style="font-size:12px; color:#9A9892;">#E7D8BC</div></div></div>
+    </div>
+
+    <div style="margin-top:36px;">
+      <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#B0894F; margin-bottom:14px;">Balance</div>
+      <div style="display:flex; height:46px; border-radius:10px; overflow:hidden; border:1px solid #E7DFCF; font-size:11px; letter-spacing:.12em; text-transform:uppercase;">
+        <div style="flex:62; background:#FBF8F1; display:flex; align-items:center; padding-left:16px; color:#9A9892;">Ivory &amp; cream</div>
+        <div style="flex:24; background:#484848; display:flex; align-items:center; padding-left:14px; color:#D9D4C8;">Charcoal</div>
+        <div style="flex:8; background:#8A8884;"></div>
+        <div style="flex:6; background:#B0894F; display:flex; align-items:center; justify-content:center; color:#3A2E18;">Gold</div>
+      </div>
+      <p style="margin:16px 0 0; font-size:14px; line-height:1.7; color:#5A5854; max-width:740px;">Roughly four parts light to one part charcoal, with gold as a thread and never a field. We never set body copy in gold, and Warm Light is reserved for the soft glow behind the mark.</p>
+    </div>
+  </section>
+
+  <!-- ================= 06 TYPOGRAPHY ================= -->
+  <section id="type" data-screen-label="Typography" style="background:#FBF8F1; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">06</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">Typography</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">Four voices, one tone</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">Engraved capitals for the name, a literary serif for headlines, a calm sans for reading, and a calligraphic hand for grace notes.</p>
+
+    <div style="display:grid; gap:18px;">
+      <div style="border:1px solid #ECE4D3; border-radius:14px; padding:34px; background:#FFFFFF; display:grid; grid-template-columns:190px 1fr; gap:30px; align-items:center;">
+        <div><div style="font-family:'Cinzel',serif; font-weight:600; font-size:62px; line-height:.9; color:#2E2E2E;">Aa</div><div style="font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#9A9892; margin-top:12px;">Cinzel &middot; Wordmark</div></div>
+        <div><div style="font-family:'Cinzel',serif; font-size:22px; letter-spacing:.05em; color:#2E2E2E;">WHITE OAK PET MEMORIAL</div><div style="font-size:13px; color:#8A8884; margin-top:12px; line-height:1.6;">The digital match for the logo's inscriptional lettering. Used for the name and short engraved labels only.</div></div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; padding:34px; background:#FFFFFF; display:grid; grid-template-columns:190px 1fr; gap:30px; align-items:center;">
+        <div><div style="font-family:'Cormorant Garamond',serif; font-size:78px; line-height:.9; color:#2E2E2E;">Aa</div><div style="font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#9A9892; margin-top:8px;">Cormorant &middot; Display</div></div>
+        <div><div style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:33px; color:#2E2E2E;">A goodbye unhurried</div><div style="font-family:'Cormorant Garamond',serif; font-size:21px; line-height:1.45; color:#5A5854; margin-top:8px;">Headlines and pull quotes in 500 and 600. Warm, literary, never stiff.</div></div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; padding:34px; background:#FFFFFF; display:grid; grid-template-columns:190px 1fr; gap:30px; align-items:center;">
+        <div><div style="font-family:'Hanken Grotesk',sans-serif; font-weight:600; font-size:78px; line-height:.9; color:#2E2E2E;">Aa</div><div style="font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#9A9892; margin-top:8px;">Hanken &middot; Body</div></div>
+        <div><div style="font-family:'Hanken Grotesk',sans-serif; font-weight:600; font-size:30px; color:#2E2E2E;">Hanken Grotesk</div><div style="font-family:'Hanken Grotesk',sans-serif; font-size:16px; line-height:1.65; color:#5A5854; margin-top:8px;">Clear and warm at any size, from a paragraph of guidance to a button in the portal. The typeface families spend the most time reading.</div></div>
+      </div>
+      <div style="border:1px solid #ECE4D3; border-radius:14px; padding:34px; background:#FFFFFF; display:grid; grid-template-columns:190px 1fr; gap:30px; align-items:center;">
+        <div><div style="font-family:'Pinyon Script',cursive; font-size:74px; line-height:.9; color:#B0894F;">Aa</div><div style="font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:#9A9892; margin-top:8px;">Pinyon &middot; Accent</div></div>
+        <div><div style="font-family:'Pinyon Script',cursive; font-size:44px; color:#2E2E2E; line-height:1;">a name, a blessing</div><div style="font-size:14px; line-height:1.6; color:#5A5854; margin-top:12px;">Reserved for a single phrase, a pet's name, the tagline. Never interface text.</div></div>
+      </div>
+    </div>
+
+    <div style="margin-top:24px; border-radius:16px; padding:54px 40px; background:#484848; text-align:center;">
+      <div style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.26em; color:#C8A977; margin-bottom:18px;">In Memory Of</div>
+      <div style="font-family:'Pinyon Script',cursive; font-size:56px; color:#E7D8BC; line-height:1;">Biscuit &amp; Willow</div>
+      <div style="font-family:'Cormorant Garamond',serif; font-size:30px; color:#F4EFE6; margin-top:10px;">Held close, always.</div>
+      <div style="font-family:'Hanken Grotesk'; font-size:14px; color:#B0AEA8; margin-top:14px; max-width:430px; margin-inline:auto; line-height:1.6;">Engraved caps, script, serif and sans, each doing one job, together.</div>
+    </div>
+  </section>
+
+  <!-- ================= 07 THE LEAF ================= -->
+  <section id="leaf" data-screen-label="The Leaf" style="position:relative; background:#484848; padding:96px 64px; overflow:hidden;">
+    <div style="position:absolute; inset:0; background-image:url('brand/leaf-cream.svg'); background-repeat:repeat; background-size:96px; opacity:0.05;"></div>
+    <div style="position:relative;">
+      <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+        <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#C8A977;">07</span>
+        <span style="flex:1; height:1px; background:rgba(255,255,255,0.16);"></span>
+        <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#A6A49E;">The Leaf</span>
+      </div>
+      <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#F4EFE6;">A quiet signature</h2>
+      <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#C7C5C0;">The white-oak leaf travels with the brand as a small grace note. It divides, it signs, it softens, always in gold or cream, never larger than the moment needs.</p>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:24px;">
+        <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); border-radius:14px; padding:34px; text-align:center;">
+          <div style="display:flex; align-items:center; justify-content:center; gap:14px; height:96px;"><span style="width:50px; height:1px; background:rgba(176,137,79,0.6);"></span><img src="brand/leaf-gold.svg" style="width:40px;"><span style="width:50px; height:1px; background:rgba(176,137,79,0.6);"></span></div>
+          <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#A6A49E; margin-top:10px;">As a divider</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); border-radius:14px; padding:34px; text-align:center;">
+          <div style="display:flex; align-items:center; justify-content:center; height:96px;"><img src="brand/leaf-cream.svg" style="width:60px;"></div>
+          <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#A6A49E; margin-top:10px;">As a seal</div>
+        </div>
+        <div style="background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.12); border-radius:14px; padding:34px; text-align:center; overflow:hidden;">
+          <div style="display:flex; align-items:center; justify-content:center; height:96px; background-image:url('brand/leaf-cream.svg'); background-repeat:repeat; background-size:54px; background-position:center;"></div>
+          <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#A6A49E; margin-top:10px;">As a pattern</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 08 IN USE ================= -->
+  <section id="use" data-screen-label="In Use" style="background:#F4EFE6; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">08</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">In Use</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">How it all comes together</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">The mark, the fonts and the palette working as one, across the places families will meet White Oak.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(12,1fr); gap:24px;">
+
+      <!-- sympathy card -->
+      <div style="grid-column:span 5; background:#FBF8F1; border:1px solid #ECE4D3; border-radius:16px; overflow:hidden;">
+        <div style="padding:40px 34px; text-align:center;">
+          <img src="brand/oak-silver.svg" style="width:72px; margin:0 auto;">
+          <div style="font-family:'Pinyon Script',cursive; font-size:40px; color:#2E2E2E; margin-top:12px; line-height:1;">With deepest sympathy</div>
+          <div style="display:flex; align-items:center; justify-content:center; gap:12px; margin:18px 0;"><span style="width:30px; height:1px; background:#D6CFBE;"></span><img src="brand/leaf-gold.svg" style="width:24px;"><span style="width:30px; height:1px; background:#D6CFBE;"></span></div>
+          <p style="font-family:'Cormorant Garamond',serif; font-size:21px; line-height:1.5; color:#4A4A48; margin:0;">Grief is the price we pay for love. May the memory of your friend bring you gentle comfort in the days ahead.</p>
+          <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#9A9892; margin-top:24px;">White Oak Pet Memorial</div>
+        </div>
+        <div style="font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#A9A79F; text-align:center; padding:13px; border-top:1px solid #ECE4D3;">Sympathy card</div>
+      </div>
+
+      <!-- certificate -->
+      <div style="grid-column:span 7; background:#FFFFFF; border:1px solid #ECE4D3; border-radius:16px; overflow:hidden;">
+        <div style="padding:34px; border:1.5px solid #EBE1CC; margin:16px; border-radius:10px; text-align:center;">
+          <img src="brand/oak-silver.svg" style="width:60px; margin:0 auto 8px;">
+          <div style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.22em; color:#B0894F;">Certificate of Cremation</div>
+          <div style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:42px; margin-top:10px; line-height:1; color:#2E2E2E;">Biscuit</div>
+          <div style="font-family:'Hanken Grotesk'; font-size:13px; color:#8A8884; margin-top:6px;">A beloved golden retriever &middot; 2011 to 2026</div>
+          <div style="display:flex; justify-content:center; gap:46px; margin-top:24px; align-items:center;">
+            <div style="text-align:left;"><div style="font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:#9A9892; white-space:nowrap;">Date of care</div><div style="font-family:'Cormorant Garamond',serif; font-size:20px; color:#2E2E2E;">June 4, 2026</div></div>
+            <img src="brand/leaf-gold.svg" style="width:30px;">
+            <div style="text-align:right;"><div style="font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:#9A9892;">Reference</div><div style="font-family:'Hanken Grotesk'; font-weight:600; font-size:20px; color:#2E2E2E;">WO-4471</div></div>
+          </div>
+          <div style="margin-top:24px; padding-top:20px; border-top:1px solid #F0E8D6;"><div style="font-family:'Pinyon Script',cursive; font-size:25px; color:#B0894F; line-height:1.2;">With gratitude for a life well loved</div></div>
+        </div>
+        <div style="font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#A9A79F; text-align:center; padding:6px 14px 15px;">Certificate of cremation</div>
+      </div>
+
+      <!-- portal -->
+      <div style="grid-column:span 7; background:#FBF8F1; border:1px solid #ECE4D3; border-radius:16px; overflow:hidden;">
+        <div style="padding:24px 28px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; padding-bottom:16px; border-bottom:1px solid #ECE4D3;">
+            <div style="display:flex; align-items:center; gap:10px;"><img src="brand/oak-silver.svg" style="width:28px;"><span style="font-family:'Cinzel',serif; font-weight:600; font-size:14px; letter-spacing:.04em; color:#2E2E2E;">White Oak Portal</span></div>
+            <span style="font-size:12px; color:#9A9892;">Biscuit's journey</span>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif; font-size:25px; margin:20px 0 6px; color:#2E2E2E;">Your companion is in our care</div>
+          <p style="margin:0 0 22px; font-size:14px; line-height:1.6; color:#6A6864;">We will let you know the moment each step is complete. There is nothing you need to do right now.</p>
+          <div style="display:flex; align-items:center; gap:0; margin-bottom:22px;">
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:8px;"><div style="width:18px; height:18px; border-radius:50%; background:#B0894F;"></div><div style="font-size:11px; color:#2E2E2E; font-weight:600;">Received</div></div>
+            <div style="height:2px; flex:1; background:#B0894F;"></div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:8px;"><div style="width:18px; height:18px; border-radius:50%; background:#B0894F;"></div><div style="font-size:11px; color:#2E2E2E; font-weight:600;">In care</div></div>
+            <div style="height:2px; flex:1; background:#DAD5C9;"></div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:8px;"><div style="width:18px; height:18px; border-radius:50%; background:#FFFFFF; border:2px solid #DAD5C9;"></div><div style="font-size:11px; color:#9A9892;">Complete</div></div>
+            <div style="height:2px; flex:1; background:#DAD5C9;"></div>
+            <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:8px;"><div style="width:18px; height:18px; border-radius:50%; background:#FFFFFF; border:2px solid #DAD5C9;"></div><div style="font-size:11px; color:#9A9892;">Ready</div></div>
+          </div>
+          <div style="display:flex; gap:12px;">
+            <div style="background:#484848; color:#FBF8F1; font-size:13px; font-weight:600; padding:11px 20px; border-radius:10px;">View Biscuit's page</div>
+            <div style="background:transparent; color:#2E2E2E; border:1px solid #D0CABC; font-size:13px; font-weight:600; padding:11px 20px; border-radius:10px;">Pickup details</div>
+          </div>
+        </div>
+        <div style="font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#A9A79F; text-align:center; padding:12px 14px; border-top:1px solid #ECE4D3;">Cremation portal</div>
+      </div>
+
+      <!-- right stack: medallion + business card -->
+      <div style="grid-column:span 5; display:grid; gap:24px;">
+        <div style="background:#484848; border:1px solid #5A5A5A; border-radius:16px; padding:30px; text-align:center;">
+          <div style="width:120px; height:120px; border-radius:50%; margin:0 auto; background:radial-gradient(circle at 38% 32%, #6E6E6C, #44443F 72%, #2F2F2C); display:flex; align-items:center; justify-content:center; box-shadow:inset 0 2px 8px rgba(255,255,255,.14), 0 8px 24px rgba(0,0,0,.4);"><img src="brand/oak-cream.svg" style="width:80px;"></div>
+          <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#C8A977; margin-top:16px;">Engraved Urn Medallion</div>
+        </div>
+        <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:16px; padding:24px; display:flex; align-items:center; gap:16px;">
+          <div style="width:60px; height:60px; border-radius:50%; background:#484848; display:flex; align-items:center; justify-content:center; flex:none;"><img src="brand/oak-cream.svg" style="width:44px;"></div>
+          <div><div style="font-family:'Cinzel',serif; font-weight:600; font-size:14px; letter-spacing:.03em; color:#2E2E2E;">White Oak Pet Memorial</div><div style="font-size:12px; color:#9A9892; margin-top:4px;">Social avatar &amp; profile</div></div>
+        </div>
+      </div>
+
+      <!-- business cards -->
+      <div style="grid-column:span 6; background:#FBF8F1; border:1px solid #ECE4D3; border-radius:16px; padding:30px; display:flex; gap:18px; align-items:center; justify-content:center; flex-wrap:wrap;">
+        <div style="width:230px; height:138px; background:#FFFFFF; border:1px solid #ECE4D3; border-radius:8px; padding:18px; display:flex; flex-direction:column; justify-content:space-between; box-shadow:0 10px 24px -16px rgba(0,0,0,.4);">
+          <img src="brand/oak-silver.svg" style="width:40px;">
+          <div><div style="font-family:'Cormorant Garamond',serif; font-size:17px; color:#2E2E2E;">Margaret Hale</div><div style="font-size:10px; letter-spacing:.08em; color:#8A8884; margin-top:2px;">Family Care Coordinator</div><div style="font-size:10px; color:#8A8884; margin-top:6px;">whiteoakpetmemorial.com</div></div>
+        </div>
+        <div style="width:230px; height:138px; background:#484848; border-radius:8px; display:flex; align-items:center; justify-content:center; box-shadow:0 10px 24px -16px rgba(0,0,0,.5);">
+          <img src="brand/full-cream.svg" style="width:96px;">
+        </div>
+      </div>
+
+      <!-- door sign -->
+      <div style="grid-column:span 6; background:#FBF8F1; border:1px solid #ECE4D3; border-radius:16px; padding:30px; display:flex; align-items:center; justify-content:center;">
+        <div style="position:relative; width:100%; max-width:300px; aspect-ratio:5/3; background:#393939; border-radius:10px; display:flex; align-items:center; justify-content:center; overflow:hidden; box-shadow:0 14px 30px -18px rgba(0,0,0,.6);">
+          <div style="position:absolute; inset:0; background:radial-gradient(circle at 50% 38%, rgba(176,137,79,0.14), rgba(176,137,79,0) 60%);"></div>
+          <img src="brand/full-cream.svg" style="position:relative; width:118px;">
+          <span style="position:absolute; bottom:12px; font-family:'Cinzel',serif; font-size:9px; letter-spacing:.3em; color:#8E8C87;">EST. MMXXVI</span>
+        </div>
+      </div>
+
+      <!-- caption row -->
+      <div style="grid-column:span 6; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#A9A79F; text-align:center;">Stationery</div>
+      <div style="grid-column:span 6; font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:#A9A79F; text-align:center;">Signage</div>
+
+    </div>
+  </section>
+
+  <!-- ================= 09 VOICE ================= -->
+  <section data-screen-label="Voice" style="background:#FBF8F1; padding:88px 64px;">
+    <div style="display:flex; align-items:center; gap:20px; margin-bottom:14px;">
+      <span style="font-family:'Cinzel',serif; font-size:14px; letter-spacing:.18em; color:#B0894F;">09</span>
+      <span style="flex:1; height:1px; background:#E2DAC8;"></span>
+      <span style="font-family:'Cinzel',serif; font-size:12px; letter-spacing:.28em; color:#9A9892;">Voice</span>
+    </div>
+    <h2 style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(32px,5vw,52px); margin:0 0 10px; letter-spacing:-.01em; color:#2E2E2E;">How we speak</h2>
+    <p style="margin:0 0 44px; max-width:560px; font-size:16px; line-height:1.7; color:#5A5854;">Gentle, dignified, reassuring. We write the way we would speak to a friend in their kitchen, softly and honestly.</p>
+
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-bottom:40px;">
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px;"><div style="font-family:'Cormorant Garamond',serif; font-size:28px; color:#2E2E2E;">Gentle</div><p style="margin:8px 0 0; font-size:14px; line-height:1.65; color:#6A6864;">Soft, plain words. Nothing clinical, nothing rushed.</p></div>
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px;"><div style="font-family:'Cormorant Garamond',serif; font-size:28px; color:#2E2E2E;">Dignified</div><p style="margin:8px 0 0; font-size:14px; line-height:1.65; color:#6A6864;">Every pet is treated as the family member they were.</p></div>
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px;"><div style="font-family:'Cormorant Garamond',serif; font-size:28px; color:#2E2E2E;">Reassuring</div><p style="margin:8px 0 0; font-size:14px; line-height:1.65; color:#6A6864;">We always say what happens next, clearly and honestly.</p></div>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px;">
+        <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#5E8C6A; margin-bottom:16px;">We Say</div>
+        <div style="display:flex; flex-direction:column; gap:12px; font-family:'Cormorant Garamond',serif; font-size:20px; color:#2E2E2E;">
+          <div>&ldquo;Your companion is in our care.&rdquo;</div>
+          <div>&ldquo;Take all the time you need.&rdquo;</div>
+          <div>&ldquo;We will walk you through every step.&rdquo;</div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF; border:1px solid #ECE4D3; border-radius:14px; padding:30px;">
+        <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.2em; color:#B25B4A; margin-bottom:16px;">We Avoid</div>
+        <div style="display:flex; flex-direction:column; gap:12px; font-family:'Hanken Grotesk'; font-size:16px; color:#9A9892;">
+          <div style="text-decoration:line-through;">Processing your request.</div>
+          <div style="text-decoration:line-through;">Disposal of remains.</div>
+          <div style="text-decoration:line-through;">Submit the form to proceed.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BACK COVER ================= -->
+  <section data-screen-label="Back" style="position:relative; background:#393939; padding:30px;">
+    <div style="position:absolute; inset:0; background:radial-gradient(circle at 50% 60%, rgba(176,137,79,0.16), rgba(176,137,79,0) 58%);"></div>
+    <div style="position:relative; border:1px solid rgba(176,137,79,0.45); padding:80px 40px; text-align:center; display:flex; flex-direction:column; align-items:center; gap:26px;">
+      <img src="brand/full-cream.svg" style="width:200px;">
+      <div style="display:flex; align-items:center; gap:16px;"><span style="width:50px; height:1px; background:rgba(176,137,79,0.5);"></span><img src="brand/leaf-gold.svg" style="width:28px;"><span style="width:50px; height:1px; background:rgba(176,137,79,0.5);"></span></div>
+      <div style="font-family:'Pinyon Script',cursive; font-size:32px; color:#E7D8BC; white-space:nowrap;">Where memory takes root</div>
+      <div style="font-family:'Cinzel',serif; font-size:11px; letter-spacing:.28em; color:#8E8C87; margin-top:10px;">whiteoakpetmemorial.com</div>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

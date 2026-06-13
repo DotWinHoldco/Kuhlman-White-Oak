@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* ===========================================================================
+   White Oak Pet Memorials — design tokens
+   Source of truth: DESIGN_DIRECTION.md. Do not invent colors/fonts here.
+   Exposed to Tailwind v4 as utilities, e.g. bg-wo-charcoal, text-wo-gold,
+   border-wo-border, font-display, font-script.
+   =========================================================================== */
+@theme {
+  /* Ink / dark grounds (warm charcoals, never pure black) */
+  --color-wo-ink: #2E2E2E;
+  --color-wo-charcoal: #393939;
+  --color-wo-charcoal-2: #484848;
+
+  /* Gold family (accent only) */
+  --color-wo-gold: #B0894F;
+  --color-wo-gold-warm: #C8A977;
+  --color-wo-gold-soft: #DCC39A;
+  --color-wo-gold-pale: #E7D8BC;
+
+  /* Paper / cream grounds */
+  --color-wo-paper: #FBF8F1;
+  --color-wo-paper-warm: #F4EFE6;
+  --color-wo-card: #FFFFFF;
+  --color-wo-paper-alt: #FBF9F4;
+
+  /* Lines & secondary text */
+  --color-wo-border: #ECE4D3;
+  --color-wo-border-2: #E2DAC8;
+  --color-wo-text-2: #5A5854;
+  --color-wo-text-mute: #9A9892;
+  --color-wo-text-on-dark: #C7C5C0;
+  --color-wo-text-on-dark-mute: #8E8C87;
+  --color-wo-stone: #8A8884;
+  --color-wo-mist: #D9D4C8;
+
+  /* Typefaces — bound to next/font CSS variables set on <html> */
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-label: var(--font-cinzel), "Cinzel", serif;
+  --font-body: var(--font-hanken), "Hanken Grotesk", system-ui, sans-serif;
+  --font-script: var(--font-pinyon), "Pinyon Script", cursive;
+  --font-sans: var(--font-hanken), "Hanken Grotesk", system-ui, sans-serif;
+
+  /* Radii */
+  --radius-wo-sm: 6px;
+  --radius-wo-md: 10px;
+  --radius-wo-lg: 14px;
+  --radius-wo-xl: 18px;
+  --radius-wo-pill: 999px;
+}
+
+:root {
+  /* 4px spacing scale (for component-level CSS) */
+  --wo-s-1: 4px;  --wo-s-2: 8px;  --wo-s-3: 12px; --wo-s-4: 16px;
+  --wo-s-5: 24px; --wo-s-6: 32px; --wo-s-7: 44px; --wo-s-8: 64px; --wo-s-9: 96px;
+}
+
+/* ===========================================================================
+   Base
+   =========================================================================== */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--color-wo-paper);
+  color: var(--color-wo-ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--color-wo-ink);
+  margin: 0;
+}
+
+img { display: block; max-width: 100%; }
+
+::selection { background: #DCC39A; color: #2E2E2E; }
+
+:focus-visible {
+  outline: 2px solid var(--color-wo-gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ===========================================================================
+   Brand utility classes
+   =========================================================================== */
+.wo-container { width: 100%; max-width: 1180px; margin-inline: auto; padding-inline: 24px; }
+@media (min-width: 768px) { .wo-container { padding-inline: 40px; } }
+
+.wo-container-narrow { width: 100%; max-width: 680px; margin-inline: auto; padding-inline: 24px; }
+
+.wo-section { padding-block: 64px; }
+@media (min-width: 768px) { .wo-section { padding-block: 96px; } }
+
+.wo-eyebrow {
+  font-family: var(--font-label);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 12px;
+  line-height: 1;
+  color: var(--color-wo-gold);
+}
+
+.wo-numeral {
+  font-family: var(--font-label);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  font-size: 14px;
+  color: var(--color-wo-gold);
+}
+
+.wo-script { font-family: var(--font-script); font-weight: 400; line-height: 1; }
+
+.wo-h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(40px, 7vw, 76px); line-height: 1.08; letter-spacing: -0.01em; }
+.wo-h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(31px, 5vw, 52px); line-height: 1.1; letter-spacing: -0.01em; }
+.wo-h3 { font-family: var(--font-display); font-weight: 600; font-size: 27px; line-height: 1.2; letter-spacing: -0.01em; }
+.wo-lede { font-size: 18px; line-height: 1.8; color: var(--color-wo-text-2); }
+
+.wo-hairline { height: 1px; background: var(--color-wo-border); border: 0; }
+
+/* Gold halo for dark heroes / emotional moments */
+.wo-halo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 40%, rgba(176,137,79,0.20) 0%, rgba(176,137,79,0.05) 36%, rgba(176,137,79,0) 60%);
+  pointer-events: none;
+}
+
+/* Dark-ground context: warm the body + heading colors */
+.on-dark { color: var(--color-wo-text-on-dark); }
+.on-dark h1, .on-dark h2, .on-dark h3, .on-dark h4 { color: var(--color-wo-paper-warm); }
+.on-dark .wo-eyebrow, .on-dark .wo-numeral { color: var(--color-wo-gold-warm); }
+.on-dark .wo-lede { color: var(--color-wo-text-on-dark); }
+
+/* Gentle reveal — used by <Reveal/>. Respects reduced motion via the component. */
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+
+/* ===========================================================================
+   Print — isolate the memoriam card
+   =========================================================================== */
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  .memoriam-card { box-shadow: none !important; border: none !important; margin: 0 auto; }
+}
