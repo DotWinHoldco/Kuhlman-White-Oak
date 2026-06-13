@@ -6,7 +6,7 @@ import { ArrangeWizard } from "@/components/wizard/ArrangeWizard";
 
 export const metadata: Metadata = {
   title: "Begin a tribute",
-  description: "Choose a tribute for your companion and arrange their care, gently and without hurry.",
+  description: "Choose a tribute for your pet and arrange their care, gently and without any rush.",
 };
 
 function CheckoutSuccess() {
@@ -18,7 +18,7 @@ function CheckoutSuccess() {
       <LeafDivider className="my-8" />
       <p className="wo-lede">
         We&rsquo;ve received your tribute and sent your portal access by email. When you feel ready,
-        you can share a photo and a few words — there&rsquo;s no hurry at all.
+        you can add a photo and a few words about them. There&rsquo;s no hurry at all.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Button href="/portal/onboarding" size="lg">
@@ -48,7 +48,7 @@ export default async function ArrangePage({
           <>
             {sp.status === "cancelled" && (
               <p className="mx-auto mb-10 max-w-[640px] rounded-[10px] border border-wo-border bg-wo-paper-alt px-5 py-4 text-center text-[14px] text-wo-text-2">
-                No payment was taken — your tribute is just as you left it. Continue whenever
+                No payment was taken, and your tribute is just as you left it. Pick up again whenever
                 you&rsquo;re ready.
               </p>
             )}

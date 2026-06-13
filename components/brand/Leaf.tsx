@@ -8,7 +8,7 @@ const LEAF: Record<LeafTone, string> = {
   charcoal: "/Logos/leaf-charcoal.svg",
 };
 
-/** The single white-oak leaf — our quiet signature. Decorative by default. */
+/** The single white-oak leaf, our quiet signature. Decorative by default. */
 export function Leaf({
   tone = "gold",
   size = 28,
@@ -31,7 +31,7 @@ export function Leaf({
   );
 }
 
-/** hairline · leaf · hairline — separates hero blocks. */
+/** hairline · leaf · hairline. Separates hero blocks. */
 export function LeafDivider({
   className,
   lineColor = "rgba(176,137,79,0.5)",

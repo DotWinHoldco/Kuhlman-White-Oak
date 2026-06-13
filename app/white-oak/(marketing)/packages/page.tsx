@@ -8,7 +8,7 @@ import { PACKAGES } from "@/lib/packages";
 export const metadata: Metadata = {
   title: "Packages",
   description:
-    "Three tributes — The Resting, The Keepsake, and The Heirloom. Each a private cremation, with the keepsakes that set them apart.",
+    "Three tributes to choose from: The Resting, The Keepsake, and The Heirloom. Each one a private cremation, with the keepsakes that set it apart.",
 };
 
 export default function PackagesPage() {
@@ -27,8 +27,8 @@ export default function PackagesPage() {
           </Reveal>
           <Reveal delay={0.16}>
             <p className="wo-lede mx-auto max-w-[600px]">
-              Every tribute begins the same way — a private cremation, and your companion returned
-              to you. They differ only in the keepsakes we craft, so you can choose what feels right.
+              Every tribute begins the same way, with a private cremation and your pet returned
+              to you. What changes is the keepsakes, so you can choose what feels right for your family.
             </p>
           </Reveal>
         </div>
@@ -47,8 +47,8 @@ export default function PackagesPage() {
           <Reveal className="mx-auto mt-14 max-w-[640px] rounded-[18px] border border-wo-border bg-wo-card p-8 text-center">
             <p className="wo-script text-[28px] text-wo-gold">A note on choosing</p>
             <p className="mt-3 text-[15px] leading-relaxed text-wo-text-2">
-              There is no wrong choice here. If you&rsquo;re unsure, begin a tribute and we&rsquo;ll
-              talk it through with you — gently, and with no hurry. You can change your mind at any
+              There is no wrong choice here. If you&rsquo;re not sure, start a tribute and we&rsquo;ll
+              talk it through with you, gently and without any rush. You can change your mind at any
               time before your companion comes home.
             </p>
             <Button href="/arrange" size="lg" className="mt-7">

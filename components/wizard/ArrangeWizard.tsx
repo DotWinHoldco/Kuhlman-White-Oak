@@ -199,7 +199,7 @@ export function ArrangeWizard({ initialPackage }: { initialPackage?: string }) {
                 <h2 className="wo-h2">Your companion</h2>
                 <p className="wo-lede mt-3">Just a few details so we can care for them by name.</p>
                 <div className="mt-8 grid gap-5 sm:grid-cols-2">
-                  <Field label="Your companion's name">
+                  <Field label="Your pet's name">
                     <input className={inputClass} value={form.petName} onChange={update("petName")} placeholder="Biscuit" />
                   </Field>
                   <Field label="Kind of animal">
@@ -257,16 +257,16 @@ export function ArrangeWizard({ initialPackage }: { initialPackage?: string }) {
                   <hr className="wo-hairline my-5" />
                   <dl className="grid gap-3 text-[14px] sm:grid-cols-2">
                     <div>
-                      <dt className="text-wo-text-mute">Companion</dt>
-                      <dd className="text-wo-ink">{form.petName || "—"}</dd>
+                      <dt className="text-wo-text-mute">Pet</dt>
+                      <dd className="text-wo-ink">{form.petName || "Not added yet"}</dd>
                     </div>
                     <div>
                       <dt className="text-wo-text-mute">In the care of</dt>
-                      <dd className="text-wo-ink">{form.ownerName || "—"}</dd>
+                      <dd className="text-wo-ink">{form.ownerName || "Not added yet"}</dd>
                     </div>
                     <div className="sm:col-span-2">
                       <dt className="text-wo-text-mute">Portal access</dt>
-                      <dd className="text-wo-ink">{form.email || "—"}</dd>
+                      <dd className="text-wo-ink">{form.email || "Not added yet"}</dd>
                     </div>
                   </dl>
                 </div>

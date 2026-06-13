@@ -33,7 +33,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "White Oak Pet Memorials — Where memory takes root",
+    default: "White Oak Pet Memorials · A gentle goodbye for your pet",
     template: "%s · White Oak Pet Memorials",
   },
   description:

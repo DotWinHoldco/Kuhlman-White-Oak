@@ -48,7 +48,7 @@ export function MemorialWizard() {
   }
 
   const canContinue = step === 1 ? form.name.trim() !== "" : true;
-  const slug = slugify(form.name || "your-companion");
+  const slug = slugify(form.name || "your-pet");
 
   // NOTE: stub. To persist: upload the file to the `pet-photos` bucket and
   // insert/update the `pets` row (owner_id = auth.uid()) via a server action.
@@ -124,7 +124,7 @@ export function MemorialWizard() {
           >
             {step === 0 && (
               <div>
-                <h2 className="wo-h2">A photo of {form.name || "your companion"}</h2>
+                <h2 className="wo-h2">A photo of {form.name || "your pet"}</h2>
                 <p className="wo-lede mt-3">Choose however they&rsquo;re best remembered. You can change it later.</p>
                 <label className="mt-8 flex aspect-[4/3] w-full max-w-[460px] cursor-pointer flex-col items-center justify-center gap-3 overflow-hidden rounded-[16px] border border-dashed border-wo-border-2 bg-wo-card text-center transition-colors hover:border-wo-gold">
                   {photo ? (
@@ -145,7 +145,7 @@ export function MemorialWizard() {
             {step === 1 && (
               <div>
                 <h2 className="wo-h2">About them</h2>
-                <p className="wo-lede mt-3">Just the essentials — their name is the part that matters most.</p>
+                <p className="wo-lede mt-3">Just the basics. Their name is the part that matters most.</p>
                 <div className="mt-8 grid gap-5 sm:grid-cols-2">
                   <label className="block sm:col-span-2">
                     <span className="mb-2 block text-[13px] font-medium text-wo-text-2">Their name</span>
@@ -186,7 +186,7 @@ export function MemorialWizard() {
                 <p className="wo-lede mt-3">Here&rsquo;s how {form.name || "their"} page will look.</p>
                 <div className="relative mt-8 overflow-hidden rounded-[18px] bg-wo-charcoal px-8 py-12 text-center on-dark">
                   <p className="wo-eyebrow">In loving memory</p>
-                  <p className="wo-script mt-4 text-[48px] text-wo-gold-pale">{form.name || "Your companion"}</p>
+                  <p className="wo-script mt-4 text-[48px] text-wo-gold-pale">{form.name || "Your pet"}</p>
                   {form.species && <p className="mt-1 font-display text-[18px] text-wo-text-on-dark">{form.species}</p>}
                   <div className="mx-auto my-6 h-40 w-40 overflow-hidden rounded-full border border-[rgba(176,137,79,0.4)]">
                     {photo ? (

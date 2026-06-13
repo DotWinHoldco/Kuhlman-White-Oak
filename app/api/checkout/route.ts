@@ -8,7 +8,7 @@ export const runtime = "nodejs";
 /**
  * POST /api/checkout
  * Body: { packageId: string, email?: string, petName?: string }
- * Returns: { url } — the Stripe-hosted Checkout URL to redirect to.
+ * Returns: { url }, the Stripe-hosted Checkout URL to redirect to.
  */
 export async function POST(req: Request) {
   try {
@@ -29,7 +29,7 @@ export async function POST(req: Request) {
             currency: "usd",
             unit_amount: pkg.priceCents,
             product_data: {
-              name: `White Oak — ${pkg.name}`,
+              name: `White Oak · ${pkg.name}`,
               description: pkg.summary,
             },
           },

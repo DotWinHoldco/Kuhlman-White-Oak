@@ -1,6 +1,6 @@
 /**
  * Reusable section-header pattern from the design spec:
- *   [Cinzel numeral · gold] ——hairline—— [Cinzel label · muted]
+ *   [Cinzel numeral · gold] [hairline] [Cinzel label · muted]
  *   H2 (Cormorant)
  *   short intro (Hanken)
  */

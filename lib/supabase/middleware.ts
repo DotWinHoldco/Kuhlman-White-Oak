@@ -21,7 +21,7 @@ export async function updateSession(req: NextRequest, res: NextResponse) {
   try {
     await supabase.auth.getUser();
   } catch {
-    // Network/keys not ready — don't block the request.
+    // Network/keys not ready, so don't block the request.
   }
   return res;
 }

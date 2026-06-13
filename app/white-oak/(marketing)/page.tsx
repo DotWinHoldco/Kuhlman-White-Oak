@@ -10,9 +10,9 @@ import { JourneyTimeline, JOURNEY_STEPS } from "@/components/portal/JourneyTimel
 import { PACKAGES } from "@/lib/packages";
 
 const VALUES = [
-  { title: "Gentle", body: "Soft, plain words and unhurried hands. Nothing clinical, nothing rushed." },
-  { title: "Dignified", body: "Every pet is treated as the family member they were — from the first call to their homecoming." },
-  { title: "Reassuring", body: "We always say what happens next, so you never have to wonder where your friend is." },
+  { title: "Gentle", body: "We use plain, kind words and take our time. Nothing clinical, nothing rushed." },
+  { title: "Dignified", body: "We treat your pet like one of the family, from your first call to the day they come home." },
+  { title: "Reassuring", body: "We always tell you what happens next, so you never have to wonder where your companion is." },
 ];
 
 export default function WhiteOakHome() {
@@ -39,12 +39,12 @@ export default function WhiteOakHome() {
             <LeafDivider className="my-9" lineColor="rgba(176,137,79,0.5)" />
           </Reveal>
           <Reveal delay={0.2}>
-            <p className="wo-script text-[34px] text-wo-gold-pale">Where memory takes root</p>
+            <p className="wo-script text-[34px] text-wo-gold-pale">Held with love, always</p>
           </Reveal>
           <Reveal delay={0.25}>
             <p className="wo-lede mx-auto mt-7 max-w-[560px]">
-              We care for pets with the same tenderness their families did, and we hold their
-              memory the way an oak holds the ground — steady, sheltering, and slow to let go.
+              We look after your companion with the same gentleness you would at home. Nothing is
+              rushed, and you will always know they are in good hands.
             </p>
           </Reveal>
           <Reveal delay={0.3}>
@@ -67,8 +67,8 @@ export default function WhiteOakHome() {
             <SectionHeader
               numeral="01"
               label="Our care"
-              title="Held with the same tenderness as family."
-              intro="From the moment your companion is in our hands, nothing is rushed and nothing is hidden. We tell you what happens next, clearly and honestly."
+              title="Cared for like one of the family."
+              intro="From the moment your pet is in our hands, nothing is rushed and nothing is hidden. We tell you what happens next, in plain and honest words."
             />
           </Reveal>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -93,7 +93,7 @@ export default function WhiteOakHome() {
               numeral="02"
               label="The tributes"
               title="Three ways to say goodbye."
-              intro="Each begins with a private cremation and your companion returned to you. They differ only in the keepsakes we craft to remember them by."
+              intro="Each one begins with a private cremation and your companion returned to you. What changes is the keepsakes you take home to remember them by."
             />
           </Reveal>
           <div className="mt-12 grid gap-6 md:grid-cols-3 md:items-stretch">
@@ -120,7 +120,7 @@ export default function WhiteOakHome() {
               numeral="03"
               label="The journey"
               title="You'll never wonder what's happening."
-              intro="The moment your tribute begins, a private portal opens. We mark each step as it's done, so you can simply be with your grief — there is nothing you need to do."
+              intro="As soon as you have arranged things, a private portal opens for you. We mark off each step as we go, so you always know where your pet is. There is nothing you need to do."
             />
           </Reveal>
           <Reveal delay={0.1}>

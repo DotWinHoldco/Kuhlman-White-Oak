@@ -19,7 +19,7 @@ export async function createClient() {
               cookieStore.set(name, value, options),
             );
           } catch {
-            // Called from a Server Component without a mutable cookie store — safe to ignore.
+            // Called from a Server Component without a mutable cookie store, safe to ignore.
           }
         },
       },
@@ -29,7 +29,7 @@ export async function createClient() {
 
 /**
  * Service-role client for webhooks and trusted server actions.
- * Bypasses RLS — only ever use on the server, never expose the key to the browser.
+ * Bypasses RLS. Only ever use on the server; never expose the key to the browser.
  */
 export function createAdminClient() {
   return createSupabaseClient(

@@ -12,8 +12,8 @@ const NAV = [
 export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-wo-border bg-wo-paper/85 backdrop-blur-md">
-      <div className="wo-container flex h-[72px] items-center justify-between gap-6">
-        <Link href="/" aria-label="White Oak Pet Memorials — home" className="flex items-center">
+      <div className="wo-container flex h-[72px] items-center justify-center gap-6 md:justify-between">
+        <Link href="/" aria-label="White Oak Pet Memorials, home" className="flex items-center">
           <Logo lockup="horizontal" tone="charcoal" width={188} />
         </Link>
 
@@ -29,7 +29,7 @@ export function Header() {
           ))}
         </nav>
 
-        <Button href="/arrange" size="md">
+        <Button href="/arrange" size="md" className="max-md:hidden">
           Begin a tribute
         </Button>
       </div>

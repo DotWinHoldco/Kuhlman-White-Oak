@@ -17,7 +17,7 @@ export const SAMPLE_PET: SamplePet = {
   name: "Biscuit",
   species: "Golden Retriever",
   slug: "biscuit",
-  years: "2011 — 2026",
+  years: "2011 – 2026",
   reference: "WO-4471",
   dateOfCare: "June 4, 2026",
   journey: "in_care",

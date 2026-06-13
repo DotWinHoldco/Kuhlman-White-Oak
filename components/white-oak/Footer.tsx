@@ -34,17 +34,17 @@ export function Footer() {
     <footer className="on-dark relative overflow-hidden bg-wo-charcoal">
       <Halo />
       <div className="wo-container relative py-16">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
-          <div>
+        <div className="grid gap-12 text-center md:grid-cols-[1.4fr_1fr_1fr_1fr] md:text-left">
+          <div className="flex flex-col items-center md:items-start">
             <Logo lockup="full" tone="cream" width={150} />
-            <p className="wo-script mt-5 text-[26px] text-wo-gold-pale">Where memory takes root</p>
+            <p className="wo-script mt-5 text-[26px] text-wo-gold-pale">Held with love, always</p>
           </div>
           {COLUMNS.map((col) => (
             <div key={col.heading}>
               <h4 className="font-label text-[12px] uppercase tracking-[0.24em] text-wo-gold-warm">
                 {col.heading}
               </h4>
-              <ul className="mt-4 flex flex-col gap-3">
+              <ul className="mt-4 flex flex-col items-center gap-3 md:items-start">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     <Link
