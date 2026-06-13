@@ -43,8 +43,8 @@ export default function WhiteOakHome() {
           </Reveal>
           <Reveal delay={0.25}>
             <p className="wo-lede mx-auto mt-7 max-w-[560px]">
-              We look after your companion with the same gentleness you would at home. Nothing is
-              rushed, and you will always know they are in good hands.
+              A life so loved deserves a tender farewell. We hold your companion with the same care
+              you always have, and stay close beside you, so no part of this is yours to carry alone.
             </p>
           </Reveal>
           <Reveal delay={0.3}>

@@ -33,7 +33,6 @@ export const PACKAGES: CremationPackage[] = [
       "Private cremation",
       "Hand-finished wooden urn",
       "Certificate of cremation",
-      "Clay paw impression",
       "Online memorial page",
     ],
   },
@@ -46,10 +45,10 @@ export const PACKAGES: CremationPackage[] = [
     medallion: "charcoal",
     featured: true,
     summary:
-      "Everything in The Resting, with a photo urn or keepsake box that holds your pet's picture, and a lock of their fur kept safe.",
+      "Everything in The Resting, with a white oak keepsake box that holds your pet's picture, and a lock of their fur kept safe.",
     includes: [
       "Everything in The Resting",
-      "Photo urn or keepsake box with your pet's picture",
+      "White oak keepsake box with your pet's picture",
       "A lock of fur, kept safe",
       "Set of six memoriam cards",
     ],
@@ -62,11 +61,10 @@ export const PACKAGES: CremationPackage[] = [
     stripePriceIdEnv: "STRIPE_PRICE_HEIRLOOM",
     medallion: "gold",
     summary:
-      "Our finest tribute, built around a solid white-oak urn. Hand-finished and engraved in champagne gold, with a cast paw print and a framed obituary to keep.",
+      "Our finest tribute. Choose an upgraded vessel, a high-end glass urn that holds your pet's picture or a luxury white oak picture box, then complete it with a cast paw print and a framed obituary to keep.",
     includes: [
       "Everything in The Keepsake",
-      "Solid, hand-finished white-oak urn",
-      "Engraved with their name in champagne gold",
+      "Upgraded vessel: a high-end glass urn with your pet's picture, or a luxury white oak picture box",
       "Cast paw print",
       "Framed obituary",
     ],
